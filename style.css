@@ -1,0 +1,79 @@
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Rammetto+One&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap");
+
+body {
+  background-color: #f2f2f2;
+  font-family: Arial;
+  color: Black;
+  font-size: 16px;
+  text-align: center;
+}
+
+header {
+  font-size: 35px;
+  font-family: "changa One", sans-serif;
+  font-
+}
+
+nav {
+  font-size: 25px;
+  justify-content: center;
+  display: flex;
+  background-color: #004c73;
+}
+
+nav li {
+  list-style-type: none;
+  padding: 25px;
+}
+
+nav a {
+  color: orangered;
+  text-decoration: none;
+  text-align: center;
+  width: 200px;
+}
+
+.bulletpoints {
+  width: 20%;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+table {
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 20px;
+  justify-content: center;
+  padding: 6px;
+  border-collapse: collapse;
+  width: 35%;
+}
+
+th {
+  border: 5px solid black;
+  padding: 8px;
+  text-align: left;
+  background-color: #004c73;
+  color: orangered;
+}
+
+td {
+  border: 5px solid black;
+  padding: 8px;
+  text-align: left;
+}
+
+section {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 20px;
+  color: black;
+  font-weight: 700;
+}
+
+a:hover {
+  color: white;
+}
